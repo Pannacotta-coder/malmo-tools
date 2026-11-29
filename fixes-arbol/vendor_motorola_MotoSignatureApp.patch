@@ -1,0 +1,17 @@
+diff --git a/Android.bp b/Android.bp
+index 2d20d89..1cab907 100644
+--- a/Android.bp
++++ b/Android.bp
+@@ -47,6 +47,9 @@ cc_prebuilt_library_shared {
+ 				"libcutils",
+ 				"libc++",
+ 				"libdl",
++				"libnativewindow",
++				"libcamera_metadata",
++				"libcamera_client",
+ 			],
+ 		},
+ 	},
+diff --git a/proprietary/system_ext/lib64/libenginepostproc.moto.so b/proprietary/system_ext/lib64/libenginepostproc.moto.so
+index 6b7422b..616a0db 100644
+Binary files a/proprietary/system_ext/lib64/libenginepostproc.moto.so and b/proprietary/system_ext/lib64/libenginepostproc.moto.so differ

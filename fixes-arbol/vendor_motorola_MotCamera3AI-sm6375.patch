@@ -1,0 +1,12 @@
+diff --git a/malmo/malmo.mk b/malmo/malmo.mk
+index 949102d..ad0fca1 100644
+--- a/malmo/malmo.mk
++++ b/malmo/malmo.mk
+@@ -4,5 +4,5 @@
+ #
+ 
+ # Moto Camera 3 AI Malmo
+-PRODUCT_PACKAGES += \
+-    MotCamera3AI-malmo
++# Moto Camera 3 AI disabled with Camera4.
++# PRODUCT_PACKAGES += MotCamera3AI-malmo
